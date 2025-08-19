@@ -1,1 +1,16 @@
 venv/
+environment/
+__pycache__/
+*.pyc
+*.pyo   
+*.pyd
+*.db    
+*.sqlite3
+*.log
+*.csv
+*.json
+*.xml
+*.pickle
+*.ipynb
+*.egg
+*.egg-info
